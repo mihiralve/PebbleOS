@@ -68,3 +68,6 @@ artifacts/
 .claude/settings.local.json
 .envrc
 .direnv
+
+dim.log
+payload.sh

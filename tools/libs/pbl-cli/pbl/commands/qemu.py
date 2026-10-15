@@ -106,7 +106,7 @@ class Qemu(_QemuCommand):
         machine_args = self._machine_args(build, spi_flash)
 
         display = f"sdl,decoration={decoration}" if decoration else "sdl"
-        machine_args += ["-display", f"{display},show-cursor=on"]
+        machine_args += ["-display", f"{display},full-screen=on,show-cursor=off"]
 
         # Both control sockets are recreated on every launch.
         monitor = build.join(emulator.MONITOR_SOCKET)
@@ -126,6 +126,7 @@ class Qemu(_QemuCommand):
             "-serial", "file:uart1.log",
             "-serial", f"tcp::{emulator.PEBBLE_TOOL_PORT},server=on,wait=off",
             "-serial", f"tcp::{emulator.CONSOLE_PORT},server=on,wait=off",
+            "-full-screen",
         ] + machine_args
 
         command = shlex.join(launch)
