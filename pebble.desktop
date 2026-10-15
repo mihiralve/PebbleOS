@@ -1,0 +1,7 @@
+# On a raspberry pi store this at /home/mihir/.config/autostart/pebble.desktop
+
+[Desktop Entry]
+Type=Application
+Name=Pebble
+Exec=/home/mihir/pebbleos/start.sh
+Terminal=false

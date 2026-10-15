@@ -1,0 +1,4 @@
+# Install wlsunset and put this in your crontab
+
+30 23 * * * /home/mihir/pebbleos/dim.sh 0.4 > /home/mihir/pebbleos/dim.log
+0 7 * * * /home/mihir/pebbleos/dim.sh 1 > /home/mihir/pebbleos/undim.log
