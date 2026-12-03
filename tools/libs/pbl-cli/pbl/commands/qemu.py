@@ -122,6 +122,7 @@ class Qemu(_QemuCommand):
             "-monitor", "stdio",
             "-monitor", f"unix:{monitor},server=on,wait=off",
             "-qmp", f"unix:{qmp},server=on,wait=off",
+            "-D", "/tmp/qemu_pebble.log",
             "-s",
             "-serial", "file:uart1.log",
             "-serial", f"tcp::{emulator.PEBBLE_TOOL_PORT},server=on,wait=off",
