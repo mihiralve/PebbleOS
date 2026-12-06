@@ -621,7 +621,11 @@ def build_payload(
         "WeatherTimestamp": now,
         "WeatherProvider": 1 if open_weather else 0,
         "LocationName": f"RF: {selected_current['realFeel']}°",
-        "TimeFormat": use_24_hour
+        "TimeFormat": 0, # Always use 12h
+        "BackgroundColor": "000000",
+        "PrimaryColor": "FFFFFF",
+        "SecondaryColor": "FFFFFF",
+        "AccentColor": "FFFFFF",
     }
 
 
